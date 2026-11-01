@@ -2,7 +2,7 @@
 
 **High-Performance Programming Language with Native C++ Core, Integrated AI, & Mathematical Computing**
 
-Official Website: [blazelang.web.app](https://blazelang.web.app)  
+Official Website: [blazelang.me](https://blazelang.me)  
 Developer & Maintainer: **ShortCodeGuy Studio**
 
 ---
